@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <rect x="0" y="0" width="640" height="300" fill="#1B2430"/>
+  <rect x="32" y="24" width="576" height="252" rx="14" fill="#202B38"/>
+
+  <!-- stage rail -->
+  <rect x="56" y="44" width="528" height="60" rx="10" fill="#26323F" stroke="#31404F"/>
+  <rect x="74" y="58" width="6" height="6" rx="1.5" fill="#4B93D6"/>
+  <rect x="88" y="54" width="58" height="9" rx="4.5" fill="#C8D3DE"/>
+  <rect x="152" y="56" width="46" height="7" rx="3.5" fill="#6C7B8A"/>
+  <rect x="470" y="52" width="62" height="16" rx="8" fill="#32414F" stroke="#41505F"/>
+  <rect x="484" y="57" width="34" height="6" rx="3" fill="#9AA9B8"/>
+
+  <circle cx="186" cy="80" r="7" fill="#567EFE"/>
+  <rect x="189" y="78" width="4" height="4" rx="1" fill="#FFFFFF"/>
+  <rect x="192" y="78" width="1" height="4" rx="0.5" fill="#FFFFFF"/>
+  <rect x="181" y="71" width="26" height="18" rx="5" fill="#E6EDF4"/>
+  <rect x="214" y="78" width="22" height="4" rx="2" fill="#41505F"/>
+  <circle cx="248" cy="80" r="6.5" fill="none" stroke="#3A4A5A" stroke-width="1.4"/>
+  <rect x="247" y="78" width="2.4" height="4" rx="1" fill="#6C7B8A"/>
+  <circle cx="263" cy="80" r="6.5" fill="none" stroke="#A78BFA" stroke-width="1.4"/>
+  <circle cx="283" cy="80" r="6.5" fill="none" stroke="#3A4A5A" stroke-width="1.4"/>
+  <rect x="282" y="78" width="2.4" height="4" rx="1" fill="#6C7B8A"/>
+  <circle cx="298" cy="80" r="6.5" fill="none" stroke="#3A4A5A" stroke-width="1.4"/>
+  <rect x="297" y="78" width="2.4" height="4" rx="1" fill="#6C7B8A"/>
+  <circle cx="313" cy="80" r="6.5" fill="none" stroke="#3A4A5A" stroke-width="1.4"/>
+  <rect x="312" y="78" width="2.4" height="4" rx="1" fill="#6C7B8A"/>
+  <circle cx="328" cy="80" r="6.5" fill="none" stroke="#3A4A5A" stroke-width="1.4"/>
+  <rect x="327" y="78" width="2.4" height="4" rx="1" fill="#6C7B8A"/>
+  <circle cx="343" cy="80" r="6.5" fill="none" stroke="#3A4A5A" stroke-width="1.4"/>
+  <rect x="342" y="78" width="2.4" height="4" rx="1" fill="#6C7B8A"/>
+  <circle cx="358" cy="80" r="6.5" fill="none" stroke="#3A4A5A" stroke-width="1.4"/>
+  <rect x="357" y="78" width="2.4" height="4" rx="1" fill="#6C7B8A"/>
+
+  <rect x="74" y="96" width="492" height="2" rx="1" fill="#31404F"/>
+  <rect x="74" y="96" width="124" height="2" rx="1" fill="#567EFE"/>
+
+  <!-- transcript hint -->
+  <rect x="90" y="126" width="200" height="8" rx="4" fill="#2E3C4A"/>
+  <rect x="90" y="142" width="300" height="8" rx="4" fill="#2A3744"/>
+  <rect x="90" y="158" width="150" height="8" rx="4" fill="#2A3744"/>
+
+  <!-- workbench panel -->
+  <rect x="56" y="186" width="528" height="74" rx="10" fill="#26323F" stroke="#31404F"/>
+  <rect x="72" y="196" width="52" height="8" rx="4" fill="#C8D3DE"/>
+  <rect x="86" y="208" width="24" height="2" rx="1" fill="#4B93D6"/>
+  <rect x="130" y="207" width="40" height="7" rx="3.5" fill="#41505F"/>
+  <rect x="180" y="207" width="48" height="7" rx="3.5" fill="#41505F"/>
+  <rect x="238" y="207" width="34" height="7" rx="3.5" fill="#41505F"/>
+  <rect x="72" y="224" width="244" height="26" rx="6" fill="#2E3C4A"/>
+  <rect x="82" y="233" width="14" height="9" rx="2" fill="#4B93D6"/>
+  <rect x="104" y="230" width="70" height="6" rx="3" fill="#C8D3DE"/>
+  <rect x="104" y="240" width="120" height="5" rx="2.5" fill="#5A6A79"/>
+  <rect x="326" y="224" width="244" height="26" rx="6" fill="#2E3C4A"/>
+  <rect x="336" y="233" width="14" height="9" rx="2" fill="#9CC6EA"/>
+  <rect x="358" y="230" width="58" height="6" rx="3" fill="#C8D3DE"/>
+  <rect x="358" y="240" width="140" height="5" rx="2.5" fill="#5A6A79"/>
+
+  <!-- composer -->
+  <rect x="56" y="268" width="528" height="44" rx="12" fill="#2A3644" stroke="#3A4A5A"/>
+  <rect x="76" y="284" width="240" height="8" rx="4" fill="#3A4A5A"/>
+  <rect x="92" y="305" width="26" height="7" rx="3.5" fill="#3A4A5A"/>
+  <circle cx="556" cy="292" r="12" fill="#4B7BF5"/>
+  <path d="M551 292h10M557 287.5l4.5 4.5-4.5 4.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

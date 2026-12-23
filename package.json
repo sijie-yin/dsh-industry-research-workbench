@@ -1,0 +1,52 @@
+{
+  "name": "dsh-industry-research-workbench",
+  "version": "1.0.0",
+  "description": "Industry research workbench: a stage rail above and a research panel below the conversation composer.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-bundle",
+    "cordis-plugin",
+    "industry-research",
+    "equity-research",
+    "投研",
+    "行业研究"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sijie-yin/dsh-industry-research-workbench.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sijie-yin/dsh-industry-research-workbench/issues"
+  },
+  "homepage": "https://github.com/sijie-yin/dsh-industry-research-workbench#readme",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+![A stage rail above the composer and the research workbench panel below it](preview.svg)
