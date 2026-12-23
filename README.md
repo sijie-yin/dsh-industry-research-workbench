@@ -6,7 +6,7 @@ A DeepSeek Harness (DSH) bundle that moves the house industry-research workflow
 right into the conversation surface: a stage rail above the composer and a
 research workbench panel below it.
 
-![研究阶段条与投研工作台面板](docs/preview.zh.svg)
+![研究阶段条与投研工作台面板 · stage rail above the composer, research panel below](https://raw.githubusercontent.com/sijie-yin/dsh-industry-research-workbench/main/docs/preview.zh.svg)
 
 ## 它做什么 / What it does
 
